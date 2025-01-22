@@ -4,7 +4,7 @@
 
 The identity needs to be "unlimited" User Access Administrator to assign previleged roles.
 
-### [Configure GitHub Secrets](https://azure.github.io/Azure-Verified-Modules/contributing/bicep/bicep-contribution-flow/#3-configure-your-ci-environment).
+### [Configure GitHub Secrets](https://azure.github.io/Azure-Verified-Modules/contributing/bicep/bicep-contribution-flow/#3-configure-your-ci-environment)
 
 In addition, add `AZURE_CREDENTIALS` as well in [the format as follows](https://github.com/marketplace/actions/azure-login#creds).
 
