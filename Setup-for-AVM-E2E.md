@@ -1,6 +1,6 @@
 > THIS IS A PUBLIC REPOSITORY. DO NOT DISCLOSE ANY CONFIDENTIAL INFORMATION HERE.
 
-### [Configure OIDC]
+### [Configure OIDC](https://azure.github.io/Azure-Verified-Modules/contributing/bicep/bicep-contribution-flow/#2-configure-a-deployment-identity-in-azure)
 
 The identity needs to be "unlimited" User Access Administrator to assign previleged roles.
 
