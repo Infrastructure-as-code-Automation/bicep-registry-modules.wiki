@@ -19,7 +19,7 @@ In addition, add `AZURE_CREDENTIALS` as well in [the format as follows](https://
 
 ### Configure [Custom CI Secrets](https://azure.github.io/Azure-Verified-Modules/contributing/bicep/bicep-contribution-flow/custom-ci-secrets/)
 
-Add CI_KEY_VAULT_NAME of repository variable, and add secrets.
+Add `CI_KEY_VAULT_NAME` of repository variable, and add secrets as mentioned in [3364](https://github.com/Azure/bicep-registry-modules/pull/3364).
 
 ### Run E2E
 
