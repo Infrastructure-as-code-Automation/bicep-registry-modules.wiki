@@ -1,0 +1,3 @@
+> THIS IS A PUBLIC REPOSITORY. DO NOT DISCLOSE ANY CONFIDENTIAL INFORMATION HERE.
+
+Welcome to the bicep-registry-modules wiki!
